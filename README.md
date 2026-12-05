@@ -17,7 +17,7 @@ et analyse des avis clients.
 vraie entreprise : entrepôt SQL Server, contrôles qualité, modèles et text mining. Aucun nom ne correspond
 à une personne réelle.
 
-**Instantané de la démo en ligne : 23/11/2026** (données au 31/12/2025). Il intègre le modèle de churn v1.6 de l'étape 7,
+**Instantané de la démo en ligne : 05/12/2026** (données au 31/12/2025, inchangées depuis l'instantané du 23/11/2026). Il intègre le modèle de churn v1.6 de l'étape 7,
 sans genre ni tranche d'âge, validé le 26/12/2026.
 
 ## Ce que fait la plateforme
